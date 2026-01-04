@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MechaBlog - blog motoryzacyjny</title>
+    <link rel="icon" href="img/logo.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div id="header">
+            <div id="logo">
+                <a href="index.html" title="Strona główna">
+                    <img src="img/logo.svg" alt="Home" id="home">
+                    <h1>MechaBlog</h1>
+                </a>
+            </div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="kalkulator.html">Kalkulator</a></li>
+                    <li><a href="redaktorzy.html">Redaktorzy</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="add-post">
+            <button id="showForm">Dodaj post</button>
+            <form id="postForm">
+                <input type="text" id="title" placeholder="Tytuł posta" required>
+                <textarea id="content" placeholder="Treść posta" required></textarea>
+                <button type="submit">Zapisz</button>
+            </form>
+        </section>
+        <section id=posts></section>
+    </main>
+
+    <footer>
+        <p>© 2026 MechaBlog</p>
+    </footer>
+
+    <script src="script/posty.js"></script>
+
+</body>
+
+</html>

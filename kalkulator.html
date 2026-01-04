@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MechaBlog - blog motoryzacyjny</title>
+    <link rel="icon" href="img/logo.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div id="header">
+            <div id="logo">
+                <a href="index.html" title="Strona główna">
+                    <img src="img/logo.svg" alt="Home" id="home">
+                    <h1>MechaBlog</h1>
+                </a>
+            </div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="kalkulator.html">Kalkulator</a></li>
+                    <li><a href="redaktorzy.html">Redaktorzy</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="kalkulator">
+            <h2>Sprawdź ile pali twoje auto!</h2>
+            <p>Oblicz średnie spalanie na 100 km na podstawie zatankowanego paliwa i przejechanych kilometrów.</p>
+
+            <form id="form-kalkulator">
+                <label for="paliwo">Zatankowałeś paliwa (w litrach):</label>
+                <input type="number" id="paliwo" step="0.01" min="0" required placeholder="np. 45.5">
+
+                <label for="kilometry">Przejechałeś kilometrów:</label>
+                <input type="number" id="kilometry" step="0.1" min="0" required placeholder="np. 550">
+
+                <button type="submit">Oblicz spalanie</button>
+            </form>
+
+            <div id="wynik"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MechaBlog</p>
+    </footer>
+
+    <script src="script/kalkulator.js"></script>
+
+</body>
+
+</html>
